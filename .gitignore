@@ -10,8 +10,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Models and artifacts
-models/
+# Models and artifacts. Leading slash: only the top-level models/ output folder.
+# A bare `models/` also matched detect/models/ (the training code) and kept it
+# out of the repo.
+/models/
 *.pkl
 *.joblib
 *.png
